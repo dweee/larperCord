@@ -2,7 +2,7 @@
   description = "larperCord: a native Discord client in Zig (Nix packaging fork)";
 
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/78cc855faf4382e44b781c23bf9f456b924ef0e2";
+    nixpkgs.url = "github:NixOS/nixpkgs/e713fda5ec9fad59317d86214b1ee646a11896ea";
     # Only used by the module checks; consumers do not need it.
     home-manager = {
       url = "github:nix-community/home-manager/5f5abf5eb8de62d954232f3797b5bf4505656b91";
