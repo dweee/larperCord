@@ -5,12 +5,12 @@
     nixpkgs.url = "github:NixOS/nixpkgs/e713fda5ec9fad59317d86214b1ee646a11896ea";
     # Only used by the module checks; consumers do not need it.
     home-manager = {
-      url = "github:nix-community/home-manager/8773bc13147634e7cbde7342487fb0ee6b16314c";
+      url = "github:nix-community/home-manager/84b10ba48b25ae0e8a87867684e5f025f550db58";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     # Only used by the nix-darwin module check.
     nix-darwin = {
-      url = "github:nix-darwin/nix-darwin/594c680c429be020d7130cc2b17d43c4760d17c7";
+      url = "github:nix-darwin/nix-darwin/1722c669c27ac41528d73e4933f4bbede026f34b";
       inputs.nixpkgs.follows = "nixpkgs";
     };
   };
