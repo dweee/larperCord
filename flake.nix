@@ -10,7 +10,7 @@
     };
     # Only used by the nix-darwin module check.
     nix-darwin = {
-      url = "github:nix-darwin/nix-darwin/1722c669c27ac41528d73e4933f4bbede026f34b";
+      url = "github:nix-darwin/nix-darwin/577bc862f3874459327c8b4cdf40c276c7e3f496";
       inputs.nixpkgs.follows = "nixpkgs";
     };
   };
