@@ -5,7 +5,7 @@
     nixpkgs.url = "github:NixOS/nixpkgs/c555305170f8bdcc9d420912c04cdf3d6d61d08c";
     # Only used by the module checks; consumers do not need it.
     home-manager = {
-      url = "github:nix-community/home-manager/782454e2b534532bf0dfbd23227cd9c98a7a7f28";
+      url = "github:nix-community/home-manager/d1cf0f656eb69a0d2806b8ca8c58eeaabb71de7c";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     # Only used by the nix-darwin module check.
